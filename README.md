@@ -87,3 +87,4 @@ Monevo was developed as a learning project to gain practical experience in Java,
 
 ### Screenshot 6
 ![Monevo Screenshot 6](screenshots/monevo-6.png)
+
