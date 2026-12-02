@@ -34,6 +34,38 @@ Built using Java and Spring Boot, Monevo combines backend development, database 
 - Maven
 - Apache PDFBox
 
+## Installation and Setup
+
+Follow these steps to run Monevo locally.
+
+**Prerequisites**
+- Java JDK
+- Maven
+- MySQL
+- IntelliJ IDEA or another Java IDE
+
+**Steps**
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/rishikaagowda/monevo-personal-finance-tracker.git
+   ```
+
+2. Open the project in IntelliJ IDEA.
+
+3. Create a MySQL database for Monevo.
+
+4. Configure the following environment variables in your Run Configuration:
+   - `DB_USERNAME` – Your MySQL username
+   - `DB_PASSWORD` – Your MySQL password
+
+5. Run `MonevoApplication.java`.
+
+6. Open your browser and visit:
+   `http://localhost:8080`
+
+**Note:** Keep your database credentials private. Do not upload passwords to GitHub.
+
 ## Project Structure
 
 ```text
@@ -88,3 +120,13 @@ Monevo was developed as a learning project to gain practical experience in Java,
 ### Screenshot 6
 ![Monevo Screenshot 6](screenshots/monevo-6.png.png)
 
+## Author
+
+**Rishika A Gowda**
+
+BSc PMCS Student | Aspiring Software Developer
+
+- GitHub: [@rishikaagowda](https://github.com/rishikaagowda)
+- Project: [Monevo – Personal Finance Tracker](https://github.com/rishikaagowda/monevo-personal-finance-tracker)
+
+Built as a personal project to strengthen my skills in Java, Spring Boot, web development and database management.
