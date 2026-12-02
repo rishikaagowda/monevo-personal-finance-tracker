@@ -74,17 +74,17 @@ Monevo was developed as a learning project to gain practical experience in Java,
 ![Monevo Dashboard](screenshots/monevo-1.png.png)
 
 ### Screenshot 2
-![Monevo Screenshot 2](screenshots/monevo-2.png)
+![Monevo Screenshot 2](screenshots/monevo-2.png.png)
 
 ### Screenshot 3
-![Monevo Screenshot 3](screenshots/monevo-3.png)
+![Monevo Screenshot 3](screenshots/monevo-3.png.png)
 
 ### Screenshot 4
-![Monevo Screenshot 4](screenshots/monevo-4.png)
+![Monevo Screenshot 4](screenshots/monevo-4.png.png)
 
 ### Screenshot 5
-![Monevo Screenshot 5](screenshots/monevo-5.png)
+![Monevo Screenshot 5](screenshots/monevo-5.png.png)
 
 ### Screenshot 6
-![Monevo Screenshot 6](screenshots/monevo-6.png)
+![Monevo Screenshot 6](screenshots/monevo-6.png.png)
 
