@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monevo | Edit Transaction</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="topbar">
+        <div>
+            <h1>Monevo<span>.</span></h1>
+            <p>Your money, your control.</p>
+        </div>
+        <a href="/" class="reset-btn">← Dashboard</a>
+    </header>
+
+    <section class="section transaction-form edit-section">
+
+        <p class="eyebrow">UPDATE YOUR RECORD</p>
+        <h2>Edit Transaction</h2>
+
+        <form th:action="@{/transactions/update/{id}(id=${transaction.id})}"
+              th:object="${transaction}"
+              method="post"
+              class="entry-form">
+
+            <div>
+                <label>Transaction Type</label>
+                <select th:field="*{type}" required>
+                    <option value="INCOME">Income</option>
+                    <option value="EXPENSE">Expense</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Amount (₹)</label>
+                <input type="number" th:field="*{amount}"
+                       min="0.01" step="0.01" required>
+            </div>
+
+            <div>
+                <label>Category</label>
+                <select th:field="*{category}" required>
+                    <option value="Food">Food</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Education">Education</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Salary">Salary</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Date</label>
+                <input type="date" th:field="*{date}" required>
+            </div>
+
+            <div class="full-width">
+                <label>Description</label>
+                <input type="text" th:field="*{description}"
+                       maxlength="150">
+            </div>
+
+            <div class="full-width form-actions">
+                <button type="submit" class="submit-btn">Update Transaction</button>
+                <a href="/" class="reset-btn">Cancel</a>
+            </div>
+
+        </form>
+
+    </section>
+
+</div>
+
+</body>
+</html>
